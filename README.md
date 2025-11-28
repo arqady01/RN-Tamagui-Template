@@ -8,6 +8,7 @@
 - **前端框架**：React 19 与 React Native 0.81.5，并通过 react-native-web 在浏览器端复用组件。
 - **UI 方案**：Tamagui（`@tamagui/core`、`@tamagui/config`）提供跨端样式与组件，配合 Expo 的字体、图标、图像等内置模块。
 - **导航与动画**：React Navigation 7 系列（bottom-tabs、elements、native）以及 react-native-reanimated、react-native-gesture-handler 等手势与动画库。
+- **绘图与可视化**：`@shopify/react-native-skia` 2.2.12 已添加到依赖，可用于高性能 Canvas 渲染，目前尚未在示例代码中调用，可在需要自定义绘图时接入。
 - **工具链**：TypeScript 5.9、ESLint 9（`eslint-config-expo`）以及 Expo CLI 指令（start/android/ios/web/reset-project）。
 
 ## 快速开始
